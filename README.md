@@ -194,8 +194,8 @@
 ### `04` // SELECTED RELEASES & LIVE FEED
 
 <!-- START_LATEST_PROJECTS -->
-- [homebrew-tap](https://github.com/AtaCanYmc/homebrew-tap): Homebrew Tap for AtaCanYmc
 - [rtfs](https://github.com/AtaCanYmc/rtfs): rtfs is an asynchronous Python CLI, SDK, FastMCP server, and optional HTTP API that queries multiple screenplay archives, parses PDF, FDX, Fountain, and HTML layouts into a typed Pydantic v2 Abstract Syntax Tree, and exports to JSON, streaming JSONL, Fountain, Final Draft, or character-normalized dialogue analytics.
+- [homebrew-tap](https://github.com/AtaCanYmc/homebrew-tap): Homebrew Tap for AtaCanYmc
 - [RubberDeck](https://github.com/AtaCanYmc/RubberDeck): Control PWA and Capacitor 8 mobile application for RubberOtter and RubberOrca USB HID and BLE 5.0 hardware.
 - [home-lite-llm](https://github.com/AtaCanYmc/home-lite-llm): This repository is configured to run a centralized LiteLLM proxy server using Docker Compose for local network and external access.
 - [robo-market-search](https://github.com/AtaCanYmc/robo-market-search): Türkiye'nin en popüler elektronik ve robotik pazarlarında tek satır kodla, çok hızlı ve eşzamanlı arama yapmanızı sağlayan Python kütüphanesi ve ekosistemi.
