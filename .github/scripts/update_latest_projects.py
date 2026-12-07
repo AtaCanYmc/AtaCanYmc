@@ -34,15 +34,15 @@ def fetch_repos(owner, count=10, token=None):
     r.raise_for_status()
     items = r.json()
 
-    # filter archived and forks and profile readme repo (if exists)
-    profile_readme_repo = owner.lower()
+    # filter archived, forks, profile readme repo, and GitHub Pages repo
+    excluded_repos = {owner.lower(), f'{owner.lower()}.github.io'}
     filtered_items = []
     for it in items:
         is_fork = it.get('fork')
         is_archived = it.get('archived')
-        is_profile_readme = it.get('name', '').lower() == profile_readme_repo
+        is_excluded = it.get('name', '').lower() in excluded_repos
 
-        if not is_fork and not is_archived and not is_profile_readme:
+        if not is_fork and not is_archived and not is_excluded:
             filtered_items.append(it)
 
     return filtered_items[:count]
