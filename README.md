@@ -194,6 +194,7 @@
 ### `04` // SELECTED RELEASES & LIVE FEED
 
 <!-- START_LATEST_PROJECTS -->
+- [forex-pytory](https://github.com/AtaCanYmc/forex-pytory): A Python library, CLI, and MCP server for extracting structured economic calendar events across Forex, Cryptocurrency, Energy, and Precious Metals markets.
 - [rtfs](https://github.com/AtaCanYmc/rtfs): Read The F***ing Script: Multi-Source Screenplay CLI, Python SDK & FastMCP Server
 - [reactive-resume-api-client-js](https://github.com/AtaCanYmc/reactive-resume-api-client-js): TypeScript and JavaScript SDK, CLI (rxresume), and MCP server for Reactive Resume v6.1.1.
 - [reactive-resume-api-client-py](https://github.com/AtaCanYmc/reactive-resume-api-client-py): An unofficial, type-safe Python API client and command-line interface (CLI) for Reactive Resume v6.1.1.
@@ -203,7 +204,6 @@
 - [tr-app-hukuk](https://github.com/AtaCanYmc/tr-app-hukuk): Türkiye'de yayında olan ya da yayına girecek mobil ve web uygulamalarının kaynak kodlarını Türk tüketici, ticaret, telif, internet yayıncılığı ve kişisel verilerin korunması mevzuatına göre denetleyen açık kaynaklı bir yapay zeka sistem yeteneğidir.
 - [ApexBridge](https://github.com/AtaCanYmc/ApexBridge): ApexBridge is a lightweight and efficient library designed for ESP8266 and ESP32 devices to seamlessly interact with Oracle APEX RESTful services. It simplifies sending authenticated HTTP requests and managing API endpoints securely.
 - [ForexFactoryChat](https://github.com/AtaCanYmc/ForexFactoryChat): AI-powered conversational assistant and economic event analyzer. This system combines real-time data scraping pipelines (covering forex, cryptocurrencies, metals, and energy) with state-of-the-art Large Language Models
-- [homebrew-tap](https://github.com/AtaCanYmc/homebrew-tap): Homebrew Tap for AtaCanYmc
 <!-- END_LATEST_PROJECTS -->
 
 <br/>
