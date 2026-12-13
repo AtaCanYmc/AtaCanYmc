@@ -194,6 +194,7 @@
 ### `04` // SELECTED RELEASES & LIVE FEED
 
 <!-- START_LATEST_PROJECTS -->
+- [reels-wiki](https://github.com/AtaCanYmc/reels-wiki): Local-first pipeline that converts saved Instagram Reels into atomic Markdown notes inside an existing 3-layer Obsidian LLM Wiki vault without duplicates.
 - [izmir-open-data-py](https://github.com/AtaCanYmc/izmir-open-data-py): İzmir Büyükşehir Belediyesi Açık Veri Portalı API servisleri için geliştirilmiş modern, asenkron Python istemci kütüphanesi, terminal CLI aracı ve MCP sunucusu.
 - [forex-pytory](https://github.com/AtaCanYmc/forex-pytory): A Python library, CLI, and MCP server for extracting structured economic calendar events across Forex, Cryptocurrency, Energy, and Precious Metals markets.
 - [rtfs](https://github.com/AtaCanYmc/rtfs): Read The F***ing Script: Multi-Source Screenplay CLI, Python SDK & FastMCP Server
@@ -203,7 +204,6 @@
 - [robo-market-search](https://github.com/AtaCanYmc/robo-market-search): Türkiye'nin en popüler elektronik ve robotik pazarlarında tek satır kodla, çok hızlı ve eşzamanlı arama yapmanızı sağlayan Python kütüphanesi ve ekosistemi.
 - [one-wrap-to-rule-them-all](https://github.com/AtaCanYmc/one-wrap-to-rule-them-all): Every December, every app you barely use insists on telling you your "top personality" in 9:16 neon gradients. OneWrap exists so you can do the exact same thing to your git commits, your coffee receipts, or a three-year group chat, compressed into a URL hash that never touches a server.
 - [tr-app-hukuk](https://github.com/AtaCanYmc/tr-app-hukuk): Türkiye'de yayında olan ya da yayına girecek mobil ve web uygulamalarının kaynak kodlarını Türk tüketici, ticaret, telif, internet yayıncılığı ve kişisel verilerin korunması mevzuatına göre denetleyen açık kaynaklı bir yapay zeka sistem yeteneğidir.
-- [ApexBridge](https://github.com/AtaCanYmc/ApexBridge): ApexBridge is a lightweight and efficient library designed for ESP8266 and ESP32 devices to seamlessly interact with Oracle APEX RESTful services. It simplifies sending authenticated HTTP requests and managing API endpoints securely.
 <!-- END_LATEST_PROJECTS -->
 
 <br/>
