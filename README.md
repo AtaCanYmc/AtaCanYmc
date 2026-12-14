@@ -194,16 +194,16 @@
 ### `04` // SELECTED RELEASES & LIVE FEED
 
 <!-- START_LATEST_PROJECTS -->
+- [robo-market-search](https://github.com/AtaCanYmc/robo-market-search): Türkiye'nin en popüler elektronik ve robotik pazarlarında tek satır kodla, çok hızlı ve eşzamanlı arama yapmanızı sağlayan Python kütüphanesi ve ekosistemi.
+- [stock-fetcher](https://github.com/AtaCanYmc/stock-fetcher): Unified Python client, CLI utility, and MCP server for retrieving stock and openly licensed images from Pexels, Pixabay, Unsplash, Flickr, Wikimedia Commons, and Openverse.
+- [resmi-gazete-cli](https://github.com/AtaCanYmc/resmi-gazete-cli): T.C. Resmi Gazete için Asenkron Python SDK, CLI ve FastMCP Sunucusu
+- [RubberOtter](https://github.com/AtaCanYmc/RubberOtter): RubberOtter is an open-source ATmega32U4 + HM-10/ESP32 wireless USB Human Interface Device (HID) hardware platform. This repository is focused exclusively on PlatformIO firmware, the ATmega32U4 Caterina 1200 bps Web Serial Flasher, and the rubberotter Python SDK, CLI, and MCP server.
+- [pocket-werewolf](https://github.com/AtaCanYmc/pocket-werewolf): Pocket Werewolf is a reimagined, serverless adaptation of the classic social deduction game Werewolf (Mafia).
 - [reels-wiki](https://github.com/AtaCanYmc/reels-wiki): Local-first pipeline that converts saved Instagram Reels into atomic Markdown notes inside an existing 3-layer Obsidian LLM Wiki vault without duplicates.
 - [izmir-open-data-py](https://github.com/AtaCanYmc/izmir-open-data-py): İzmir Büyükşehir Belediyesi Açık Veri Portalı API servisleri için geliştirilmiş modern, asenkron Python istemci kütüphanesi, terminal CLI aracı ve MCP sunucusu.
 - [forex-pytory](https://github.com/AtaCanYmc/forex-pytory): A Python library, CLI, and MCP server for extracting structured economic calendar events across Forex, Cryptocurrency, Energy, and Precious Metals markets.
 - [rtfs](https://github.com/AtaCanYmc/rtfs): Read The F***ing Script: Multi-Source Screenplay CLI, Python SDK & FastMCP Server
 - [reactive-resume-api-client-js](https://github.com/AtaCanYmc/reactive-resume-api-client-js): TypeScript and JavaScript SDK, CLI (rxresume), and MCP server for Reactive Resume v6.1.1.
-- [reactive-resume-api-client-py](https://github.com/AtaCanYmc/reactive-resume-api-client-py): An unofficial, type-safe Python API client and command-line interface (CLI) for Reactive Resume v6.1.1.
-- [izbb-acikveri-haritalari](https://github.com/AtaCanYmc/izbb-acikveri-haritalari): İzmir Açık Veri Haritaları, İzmir Büyükşehir Belediyesi'nin açık veri API'lerini kullanarak, şehrin çeşitli kategorilerindeki önemli yerlerini etkileşimli haritalar üzerinde sunmaktadır.
-- [robo-market-search](https://github.com/AtaCanYmc/robo-market-search): Türkiye'nin en popüler elektronik ve robotik pazarlarında tek satır kodla, çok hızlı ve eşzamanlı arama yapmanızı sağlayan Python kütüphanesi ve ekosistemi.
-- [one-wrap-to-rule-them-all](https://github.com/AtaCanYmc/one-wrap-to-rule-them-all): Every December, every app you barely use insists on telling you your "top personality" in 9:16 neon gradients. OneWrap exists so you can do the exact same thing to your git commits, your coffee receipts, or a three-year group chat, compressed into a URL hash that never touches a server.
-- [tr-app-hukuk](https://github.com/AtaCanYmc/tr-app-hukuk): Türkiye'de yayında olan ya da yayına girecek mobil ve web uygulamalarının kaynak kodlarını Türk tüketici, ticaret, telif, internet yayıncılığı ve kişisel verilerin korunması mevzuatına göre denetleyen açık kaynaklı bir yapay zeka sistem yeteneğidir.
 <!-- END_LATEST_PROJECTS -->
 
 <br/>
