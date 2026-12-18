@@ -194,6 +194,9 @@
 ### `04` // SELECTED RELEASES & LIVE FEED
 
 <!-- START_LATEST_PROJECTS -->
+- [reels-wiki](https://github.com/AtaCanYmc/reels-wiki): Turn saved Instagram Reels, TikToks, and YouTube Shorts into searchable, evidence-backed knowledge you can find again.
+- [homebrew-tap](https://github.com/AtaCanYmc/homebrew-tap): Homebrew Tap for AtaCanYmc
+- [izmir-open-data-js](https://github.com/AtaCanYmc/izmir-open-data-js): İzmir Büyükşehir Belediyesi Açık Veri Portalı API servisleri için geliştirilmiş TypeScript ve JavaScript istemci kütüphanesi, terminal CLI aracı ve MCP sunucusu.
 - [bom-tr](https://github.com/AtaCanYmc/bom-tr): bomTR, Türkiye'deki 6 elektronik bileşen mağazasında fiyat/stok kıyaslamak için geliştirilmiş bir Chrome Manifest V3 eklentisidir.
 - [robo-market-search](https://github.com/AtaCanYmc/robo-market-search): Türkiye'nin en popüler elektronik ve robotik pazarlarında tek satır kodla, çok hızlı ve eşzamanlı arama yapmanızı sağlayan Python kütüphanesi ve ekosistemi.
 - [AWS-SAA-C03-Study-Notes](https://github.com/AtaCanYmc/AWS-SAA-C03-Study-Notes): Structured study repository for the AWS Certified Solutions Architect - Associate (SAA-C03) examination. Contains curated scenario reviews, comprehensive question banks with verified answer keys, and architectural concept callouts formatted in GitHub Flavored Markdown.
@@ -201,9 +204,6 @@
 - [resmi-gazete-cli](https://github.com/AtaCanYmc/resmi-gazete-cli): T.C. Resmi Gazete için Asenkron Python SDK, CLI ve FastMCP Sunucusu
 - [RubberOtter](https://github.com/AtaCanYmc/RubberOtter): RubberOtter is an open-source ATmega32U4 + HM-10/ESP32 wireless USB Human Interface Device (HID) hardware platform. This repository is focused exclusively on PlatformIO firmware, the ATmega32U4 Caterina 1200 bps Web Serial Flasher, and the rubberotter Python SDK, CLI, and MCP server.
 - [pocket-werewolf](https://github.com/AtaCanYmc/pocket-werewolf): Pocket Werewolf is a reimagined, serverless adaptation of the classic social deduction game Werewolf (Mafia).
-- [reels-wiki](https://github.com/AtaCanYmc/reels-wiki): Local-first pipeline that converts saved Instagram Reels into atomic Markdown notes inside an existing 3-layer Obsidian LLM Wiki vault without duplicates.
-- [izmir-open-data-py](https://github.com/AtaCanYmc/izmir-open-data-py): İzmir Büyükşehir Belediyesi Açık Veri Portalı API servisleri için geliştirilmiş modern, asenkron Python istemci kütüphanesi, terminal CLI aracı ve MCP sunucusu.
-- [forex-pytory](https://github.com/AtaCanYmc/forex-pytory): A Python library, CLI, and MCP server for extracting structured economic calendar events across Forex, Cryptocurrency, Energy, and Precious Metals markets.
 <!-- END_LATEST_PROJECTS -->
 
 <br/>
