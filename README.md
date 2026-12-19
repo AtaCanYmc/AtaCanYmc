@@ -194,6 +194,8 @@
 ### `04` // SELECTED RELEASES & LIVE FEED
 
 <!-- START_LATEST_PROJECTS -->
+- [WhoDisGit](https://github.com/AtaCanYmc/WhoDisGit): See who follows you back on GitHub, who does not, and what your repositories add up to. It runs in your browser, needs no account and is read-only.
+- [well-document](https://github.com/AtaCanYmc/well-document): Agent skills and stdlib-only linters that keep repository documentation grounded, specific, and free of AI slop.
 - [reels-wiki](https://github.com/AtaCanYmc/reels-wiki): Turn saved Instagram Reels, TikToks, and YouTube Shorts into searchable, evidence-backed knowledge you can find again.
 - [homebrew-tap](https://github.com/AtaCanYmc/homebrew-tap): Homebrew Tap for AtaCanYmc
 - [izmir-open-data-js](https://github.com/AtaCanYmc/izmir-open-data-js): İzmir Büyükşehir Belediyesi Açık Veri Portalı API servisleri için geliştirilmiş TypeScript ve JavaScript istemci kütüphanesi, terminal CLI aracı ve MCP sunucusu.
@@ -202,8 +204,6 @@
 - [AWS-SAA-C03-Study-Notes](https://github.com/AtaCanYmc/AWS-SAA-C03-Study-Notes): Structured study repository for the AWS Certified Solutions Architect - Associate (SAA-C03) examination. Contains curated scenario reviews, comprehensive question banks with verified answer keys, and architectural concept callouts formatted in GitHub Flavored Markdown.
 - [stock-fetcher](https://github.com/AtaCanYmc/stock-fetcher): Unified Python client, CLI utility, and MCP server for retrieving stock and openly licensed images from Pexels, Pixabay, Unsplash, Flickr, Wikimedia Commons, and Openverse.
 - [resmi-gazete-cli](https://github.com/AtaCanYmc/resmi-gazete-cli): T.C. Resmi Gazete için Asenkron Python SDK, CLI ve FastMCP Sunucusu
-- [RubberOtter](https://github.com/AtaCanYmc/RubberOtter): RubberOtter is an open-source ATmega32U4 + HM-10/ESP32 wireless USB Human Interface Device (HID) hardware platform. This repository is focused exclusively on PlatformIO firmware, the ATmega32U4 Caterina 1200 bps Web Serial Flasher, and the rubberotter Python SDK, CLI, and MCP server.
-- [pocket-werewolf](https://github.com/AtaCanYmc/pocket-werewolf): Pocket Werewolf is a reimagined, serverless adaptation of the classic social deduction game Werewolf (Mafia).
 <!-- END_LATEST_PROJECTS -->
 
 <br/>
